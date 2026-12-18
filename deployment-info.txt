@@ -1,0 +1,4 @@
+Application: Nginx
+Environment: Azure Ubuntu VM
+Purpose: Server Health Monitoring
+Status: Active
