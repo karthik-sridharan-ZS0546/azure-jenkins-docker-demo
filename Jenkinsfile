@@ -21,5 +21,12 @@ pipeline {
                 sh 'df -h'
             }
         }
+
+        // Add this new stage
+        stage('Selected Environment') {
+            steps {
+                echo "Selected environment: ${params.ENVIRONMENT}"
+            }
+        }
     }
 }
